@@ -1,5 +1,5 @@
 # Install Python 3.4 #
-Download https://www.python.org/downloads/release/python-343/
+Download and Install https://www.python.org/ftp/python/3.4.3/python-3.4.3.amd64.msi
 
 # Install requirements #
 1. Open a PowerShell
