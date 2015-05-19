@@ -5,7 +5,7 @@ Download https://www.python.org/downloads/release/python-343/
 1. Open a PowerShell
 2. Run 
 
-    pip install requests BeautifulSoup4
+    C:\Python34\Scripts\pip.exe install requests BeautifulSoup4
 
 # Download #
 Download mycoursesdownloader.py from https://raw.githubusercontent.com/volfco/MyCoursesDownloader/master/mycoursesdownloader.py
@@ -13,4 +13,4 @@ Download mycoursesdownloader.py from https://raw.githubusercontent.com/volfco/My
 # Run #
 Now, in the powershell window you have open, use the cd command to change where you downloaded mycoursesdownloader.py. Now run
 
-    python mycoursesdownloader.py -u <RIT Username> -p <RIT Password> -d MyCourses
+    C:\Python34\python.exe .\mycoursesdownloader.py -u <RIT Username> -p <RIT Password> -d MyCourses
